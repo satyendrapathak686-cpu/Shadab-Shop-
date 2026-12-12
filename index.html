@@ -33,7 +33,8 @@ button,.btn{background:var(--p);color:#fff;cursor:pointer;text-decoration:none;d
 <div class="row"><a class="btn" href="tel:+919236972828">कॉल करें</a><a class="btn" href="https://wa.me/919236972828">WhatsApp</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=ठेकी+चौराहा+करौत+रोड">नक्शा</a></div></footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
-const SUPABASE_URL="",SUPABASE_KEY="";
+const NEXT_PUBLIC_SUPABASE_URL=https://hnqnivigkyjjhlxaomyy.supabase.co
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_vV9_TLxzkXBfCKIPvHuUSg_E4uIOD_T="",SUPABASE_KEY="";
 const CATS=["लिपस्टिक और लिप ग्लॉस","फाउंडेशन और पाउडर","काजल और आईलाइनर","स्किन केयर","हेयर केयर","ब्यूटी एक्सेसरीज़","साड़ी","सूट और ड्रेस मटेरियल","कुर्ती","दुपट्टा","महिलाओं के कपड़े","शर्ट","टी-शर्ट","जींस","ट्राउज़र","कैज़ुअल वियर","पुरुषों की एक्सेसरीज़","बच्चों के कपड़े","स्पोर्ट्स","जूते","बेल्ट","मेकअप","नेल आर्ट","परफ्यूम","चूड़ियाँ","हैंडबैग और पर्स","घड़ी","चश्मा","ज्वेलरी"];
 const $=id=>document.getElementById(id),el=(t,x)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;return e};
 const db=SUPABASE_URL?supabase.createClient(SUPABASE_URL,SUPABASE_KEY):null;
